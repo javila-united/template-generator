@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(mkdir -p \"/Users/joseavila/Documents/United Realty/Templates-jen/template-generator/public/templates\" && cp \"/Users/joseavila/Documents/United Realty/Templates-jen/docgen_app/templates/\"*.docx \"/Users/joseavila/Documents/United Realty/Templates-jen/template-generator/public/templates/\")"
+    ]
+  }
+}
